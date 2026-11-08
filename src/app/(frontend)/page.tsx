@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 
+import { AffiliateAnchor } from '@/components/AffiliateAnchor'
+import { CopyCode } from '@/components/CopyCode'
 import { DealList } from '@/components/DealList'
 import { DestinationGrid } from '@/components/DestinationGrid'
 import { JsonLd } from '@/components/JsonLd'
@@ -19,8 +21,11 @@ import {
   SITE_URL,
 } from '@/lib/payload'
 import { pageMeta, publisher } from '@/lib/seo'
+import type { Deal } from '@/payload-types'
 
 export const dynamic = 'force-dynamic'
+
+const partnerName = (deal: Deal) => (typeof deal.partner === 'object' ? deal.partner?.name ?? '' : '')
 
 export const metadata: Metadata = {
   ...pageMeta({ title: SITE_TITLE, description: SITE_DESCRIPTION, path: '/' }),
@@ -37,6 +42,12 @@ export default async function HomePage() {
     payload.find({ collection: 'posts', where: publishedWhere(), limit: 6, depth: 1, sort: '-publishedAt' }),
     payload.find({ collection: 'destinations', where: { country: { like: '국내' } }, limit: 8, depth: 0, pagination: false, sort: 'order' }),
   ])
+
+  // Codes above the fold: first featured deal with a code per partner, max 3.
+  const heroCodes = deals
+    .filter((deal) => deal.code)
+    .filter((deal, i, list) => list.findIndex((d) => partnerName(d) === partnerName(deal)) === i)
+    .slice(0, 3)
 
   return (
     <>
@@ -59,6 +70,21 @@ export default async function HomePage() {
         tall
         title="결제 버튼 누르기 전, 코드부터 넣으세요"
       >
+        {heroCodes.length ? (
+          <ul className="hero-codes" aria-label="지금 바로 쓰는 코드">
+            {heroCodes.map((deal) => (
+              <li key={deal.id}>
+                <small>
+                  {partnerName(deal)} · {deal.benefit}
+                </small>
+                <CopyCode code={deal.code!} />
+                <AffiliateAnchor className="hero-codes__go" link={deal.affiliateLink}>
+                  {partnerName(deal)}에서 쓰기 →
+                </AffiliateAnchor>
+              </li>
+            ))}
+          </ul>
+        ) : null}
         <div className="hero-actions">
           <Link className="button button--go" href="/deals">
             할인코드 전체 보기
