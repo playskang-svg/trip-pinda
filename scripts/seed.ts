@@ -20,7 +20,7 @@ import {
   VERIFIED,
 } from './seed-data'
 import { blogPosts } from './seed-blog'
-import { coined, trendPosts } from './seed-trends'
+import { coined, metaTitles, trendPosts } from './seed-trends'
 
 type IssuedLink = { url?: string; title?: string; program?: string; landing: string; error?: string }
 type CatalogEntry = {
@@ -327,7 +327,7 @@ for (const [index, post] of posts.entries()) {
       title: post.title,
       slug: post.slug,
       // The coined term has to appear in the title and opening for Naver to tie it to this page.
-      metaTitle: coined[post.slug] ? `${post.title} | ${coined[post.slug]}` : undefined,
+      metaTitle: metaTitles[post.slug] ?? (coined[post.slug] ? `${post.title} | ${coined[post.slug]}` : undefined),
       summary: post.summary,
       category: categoryIds[post.category],
       heroImage: media[post.hero],

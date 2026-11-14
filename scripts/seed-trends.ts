@@ -129,7 +129,7 @@ export const trendPosts: typeof blogPosts = [
     slug: 'travel-card-japan-atm',
     title: '트래블월렛 트래블로그 비교, 일본 ATM에서 돈 뽑을 때',
     hook: '카드 수수료 0원이어도 ATM 수수료는 따로 나갈 수 있습니다.',
-    summary: '두 카드 모두 환전 우대를 내세우지만 일본 ATM 수수료는 기기마다 다릅니다. 인출 화면의 수수료 문구를 보고, 한도와 조건은 공식 앱에서 확인하세요.',
+    summary: '일본 ATM 수수료는 카드사 수수료와 별개로 기기마다 약 110~220엔이 붙을 수 있습니다. 트래블로그는 세븐뱅크, 트래블월렛은 이온 ATM을 많이 씁니다. 인출 화면 수수료 문구 확인법과 현금·카드 나눠 쓰는 순서를 2026년 11월 기준으로 정리했습니다.',
     category: 'blog',
     hero: 'deals',
     deals: [],
@@ -322,4 +322,10 @@ export const coined: Record<string, string> = {
   'trip-com-code-november': '렌터카코드표',
   'cheap-flight-tips': '항공권코드표',
   'klook-coupon-guide': '클룩코드표',
+}
+
+// Search titles tuned from Search Console queries (CTR fixes). Overrides `title | coined`.
+export const metaTitles: Record<string, string> = {
+  // 2026-11-14: '트래블로그 일본 atm 수수료' 순위 6~8, 클릭 0 → 검색어·답을 앞으로
+  'travel-card-japan-atm': '트래블로그·트래블월렛 일본 ATM 수수료, 세븐일레븐·이온 어디서 뽑을까 (2026)',
 }
