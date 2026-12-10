@@ -1,0 +1,207 @@
+- klook-coupon | klook | 클룩 세시간전 전용 할인쿠폰 | https://www.klook.com/ko/tetris/promo/threehoursahead/
+- trip-coupon-activity | tripcom | 트립닷컴 액티비티 | https://kr.trip.com/things-to-do/
+- trip-home | tripcom | 트립닷컴 | https://kr.trip.com/
+- trip-hotels | tripcom | 트립닷컴 호텔 | https://kr.trip.com/hotels/
+- traveloka-china | partnerize_traveloka | 트래블로카 떠나요 중국 | https://www.traveloka.com/ko-kr/promotion/travel-to-china
+- traveloka-parata | partnerize_traveloka | 트래블로카 파라타항공 | https://www.traveloka.com/ko-kr/flight/airline/parata-air.we
+- traveloka-home | partnerize_traveloka | 트래블로카 | https://www.traveloka.com/ko-kr
+- kkday-yokabus | kkday | KKday 후쿠오카 요카버스 | https://www.kkday.com/ko/promo/fukuoka_yokabus_kr
+- klook-china | klook | 클룩 중국 여행 기획전 | https://www.klook.com/ko/tetris/promo/affiliatefollowmechina/
+- klook-car | klook | 클룩 렌터카 | https://www.klook.com/ko/car-rentals/
+- agoda-home | agoda | 아고다 | https://www.agoda.com/ko-kr/
+- nol-home | linkprice_yanolja | NOL 야놀자 | https://nol.yanolja.com/
+- tripstore-home | tripstore | 트립스토어 | https://www.tripstore.kr/
+- tiqets-home | tiqets | Tiqets | https://www.tiqets.com/ko/
+- hanatour-home | hanatour | 하나투어 | https://3hoursahead.hanatour.com/
+- ttang-home | linkprice_ttang | 땡처리닷컴 | https://ttang.com/index.do
+- holafly-home | impactcom_holafly | Holafly eSIM | https://esim.holafly.com/ko/
+- lounge-home | ebridge | 더라운지 공항 라운지 | https://3hoursahead.theloungemembers.com/sale/
+- yeogi-double | yeogi | 더블쿠폰 핫세일 | https://www.yeogi.com/event/3628/%25EB%258D%2594%25EB%25B8%2594%25EC%25BF%25A0%25ED%258F%2
+- yeogi-domestic | yeogi | 국내여행 오픈런 | https://www.yeogi.com/event/4457/%25EA%25B5%25AD%25EB%2582%25B4%25EC%2597%25AC%25ED%2596%2
+- yeogi-overseas | yeogi | 해외여행 오픈런 | https://www.yeogi.com/event/4458/%25ED%2595%25B4%25EC%2599%25B8%25EC%2597%25AC%25ED%2596%2
+- yeogi-lowest | yeogi | 해외 숙소 최저가 보상제 | https://www.yeogi.com/event/3749/%25ED%2595%25B4%25EC%2599%25B8%2520%25EC%2588%2599%25EC%2
+- yeogi-home | yeogi | 국내외 숙소 | https://www.yeogi.com/
+- hotel-trip-tokyo | tripcom | 도쿄 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=228
+- tour-klook-tokyo | klook | 도쿄 투어 (클룩) | https://www.klook.com/ko/destination/c28-tokyo/
+- hotel-trip-osaka | tripcom | 오사카 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=219
+- tour-klook-osaka | klook | 오사카 투어 (클룩) | https://www.klook.com/ko/destination/c29-osaka/
+- hotel-trip-kyoto | tripcom | 교토 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=734
+- tour-klook-kyoto | klook | 교토 투어 (클룩) | https://www.klook.com/ko/destination/c30-kyoto/
+- hotel-trip-fukuoka | tripcom | 후쿠오카 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=248
+- tour-klook-fukuoka | klook | 후쿠오카 투어 (클룩) | https://www.klook.com/ko/destination/c5209-fukuoka/
+- hotel-trip-sapporo | tripcom | 삿포로 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=641
+- tour-klook-sapporo | klook | 삿포로 투어 (클룩) | https://www.klook.com/ko/destination/c133938-sapporo/
+- tour-klook-okinawa | klook | 오키나와 투어 (클룩) | https://www.klook.com/ko/destination/c13641-naha/
+- hotel-trip-danang | tripcom | 다낭 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=1356
+- tour-klook-danang | klook | 다낭 투어 (클룩) | https://www.klook.com/ko/destination/c74-da-nang/
+- hotel-trip-nhatrang | tripcom | 나트랑 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=1777
+- tour-klook-nhatrang | klook | 나트랑 투어 (클룩) | https://www.klook.com/ko/destination/c208-nha-trang/
+- hotel-trip-phuquoc | tripcom | 푸꾸옥 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=5649
+- tour-klook-phuquoc | klook | 푸꾸옥 투어 (클룩) | https://www.klook.com/ko/destination/c130-phu-quoc/
+- hotel-trip-hanoi | tripcom | 하노이 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=286
+- tour-klook-hanoi | klook | 하노이 투어 (클룩) | https://www.klook.com/ko/destination/c34-hanoi/
+- tour-klook-hochiminh | klook | 호치민 투어 (클룩) | https://www.klook.com/ko/destination/c33-ho-chi-minh-city/
+- hotel-trip-bangkok | tripcom | 방콕 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=359
+- tour-klook-bangkok | klook | 방콕 투어 (클룩) | https://www.klook.com/ko/destination/c4-bangkok/
+- hotel-trip-phuket | tripcom | 푸켓 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=725
+- tour-klook-phuket | klook | 푸켓 투어 (클룩) | https://www.klook.com/ko/destination/c7-phuket/
+- hotel-trip-chiangmai | tripcom | 치앙마이 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=623
+- tour-klook-chiangmai | klook | 치앙마이 투어 (클룩) | https://www.klook.com/ko/destination/c5-chiang-mai/
+- hotel-trip-taipei | tripcom | 타이베이 호텔 (트립닷컴) | https://kr.trip.com/hotels/list?city=617
+- tour-klook-taipei | klook | 타이베이 투어 (클룩) | https://www.klook.com/ko/destination/c19-taipei/
+- yeogi-coupon-1130 | yeogi | 세시간전 전용 쿠폰팩 | https://www.yeogi.com/event/4869/%25EC%2584%25B8%25EC%258B%259C%25EA%25B0%2584%25EC%25A0%2
+- yeogi-59067 | yeogi | 시그니엘 서울 | https://www.yeogi.com/domestic-accommodations/59067
+- yeogi-7036 | yeogi | 그랜드 워커힐 서울 | https://www.yeogi.com/domestic-accommodations/7036
+- yeogi-6674 | yeogi | 더그랜드롯데 서울 | https://www.yeogi.com/domestic-accommodations/6674
+- yeogi-69906 | yeogi | 조선 팰리스 서울 강남 | https://www.yeogi.com/domestic-accommodations/69906
+- yeogi-6754 | yeogi | 신라스테이 광화문 | https://www.yeogi.com/domestic-accommodations/6754
+- yeogi-80334 | yeogi | 인스파이어 엔터테인먼트 리조트 | https://www.yeogi.com/domestic-accommodations/80334
+- yeogi-45684 | yeogi | 파라다이스시티 | https://www.yeogi.com/domestic-accommodations/45684
+- yeogi-66020 | yeogi | 시그니엘 부산 | https://www.yeogi.com/domestic-accommodations/66020
+- yeogi-66692 | yeogi | 그랜드 조선 부산 | https://www.yeogi.com/domestic-accommodations/66692
+- yeogi-6910 | yeogi | 파라다이스 호텔 부산 | https://www.yeogi.com/domestic-accommodations/6910
+- yeogi-46240 | yeogi | 아난티 앳 부산 코브 | https://www.yeogi.com/domestic-accommodations/46240
+- yeogi-6307 | yeogi | 호메르스 호텔 | https://www.yeogi.com/domestic-accommodations/6307
+- yeogi-66687 | yeogi | 그랜드 조선 제주 | https://www.yeogi.com/domestic-accommodations/66687
+- yeogi-71362 | yeogi | 파르나스 호텔 제주 | https://www.yeogi.com/domestic-accommodations/71362
+- yeogi-8593 | yeogi | 제주신라호텔 | https://www.yeogi.com/domestic-accommodations/8593
+- yeogi-6815 | yeogi | 롯데호텔 제주 | https://www.yeogi.com/domestic-accommodations/6815
+- yeogi-6654 | yeogi | 해비치 호텔&리조트 | https://www.yeogi.com/domestic-accommodations/6654
+- yeogi-48951 | yeogi | 세인트존스 호텔 | https://www.yeogi.com/domestic-accommodations/48951
+- yeogi-49688 | yeogi | 스카이베이호텔 경포 | https://www.yeogi.com/domestic-accommodations/49688
+- yeogi-79662 | yeogi | 카시아 속초 | https://www.yeogi.com/domestic-accommodations/79662
+- yeogi-47406 | yeogi | 롯데리조트 속초 | https://www.yeogi.com/domestic-accommodations/47406
+- yeogi-6800 | yeogi | 쏠비치 양양 호텔 | https://www.yeogi.com/domestic-accommodations/6800
+- yeogi-6900 | yeogi | 라한셀렉트 경주 | https://www.yeogi.com/domestic-accommodations/6900
+- yeogi-6607 | yeogi | 소노캄 여수 | https://www.yeogi.com/domestic-accommodations/6607
+- yeogi-6626 | yeogi | 히든베이 호텔 | https://www.yeogi.com/domestic-accommodations/6626
+- yeogi-64806 | yeogi | 라한호텔 전주 | https://www.yeogi.com/domestic-accommodations/64806
+- yeogi-67159 | yeogi | 대구 메리어트 호텔 | https://www.yeogi.com/domestic-accommodations/67159
+- yeogi-68867 | yeogi | 호텔 오노마 대전 | https://www.yeogi.com/domestic-accommodations/68867
+- yeogi-6605 | yeogi | 소노캄 거제 | https://www.yeogi.com/domestic-accommodations/6605
+- yeogi-78899 | yeogi | 아난티 앳 남해 | https://www.yeogi.com/domestic-accommodations/78899
+- hotel-yeogi-seoul | yeogi | 서울 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EC%84%9C%EC%9A%B
+- hotel-yeogi-busan | yeogi | 부산 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EB%B6%80%EC%82%B
+- hotel-yeogi-jeju | yeogi | 제주 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EC%A0%9C%EC%A3%B
+- hotel-yeogi-gangneung | yeogi | 강릉 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EA%B0%95%EB%A6%8
+- hotel-yeogi-sokcho | yeogi | 속초 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EC%86%8D%EC%B4%8
+- hotel-yeogi-gyeongju | yeogi | 경주 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EA%B2%BD%EC%A3%B
+- hotel-yeogi-yeosu | yeogi | 여수 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EC%97%AC%EC%88%9
+- hotel-yeogi-incheon | yeogi | 인천 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EC%9D%B8%EC%B2%9
+- hotel-yeogi-yangyang | yeogi | 양양 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EC%96%91%EC%96%9
+- hotel-yeogi-jeonju | yeogi | 전주 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EC%A0%84%EC%A3%B
+- hotel-yeogi-daegu | yeogi | 대구 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EB%8C%80%EA%B5%A
+- hotel-yeogi-daejeon | yeogi | 대전 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EB%8C%80%EC%A0%8
+- hotel-yeogi-geoje | yeogi | 거제 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EA%B1%B0%EC%A0%9
+- hotel-yeogi-namhae | yeogi | 남해 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EB%82%A8%ED%95%B
+- hotel-yeogi-pyeongchang | yeogi | 평창 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%ED%8F%89%EC%B0%B
+- hotel-yeogi-gapyeong | yeogi | 가평 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EA%B0%80%ED%8F%8
+- hotel-yeogi-chuncheon | yeogi | 춘천 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EC%B6%98%EC%B2%9
+- hotel-yeogi-suwon | yeogi | 수원 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EC%88%98%EC%9B%9
+- hotel-yeogi-cheonan | yeogi | 천안 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EC%B2%9C%EC%95%8
+- hotel-yeogi-gwangju | yeogi | 광주 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EA%B4%91%EC%A3%B
+- hotel-yeogi-ulsan | yeogi | 울산 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%EC%9A%B8%EC%82%B
+- hotel-yeogi-pohang | yeogi | 포항 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%ED%8F%AC%ED%95%A
+- hotel-yeogi-tongyeong | yeogi | 통영 숙소 | https://www.yeogi.com/domestic-accommodations?searchType=KEYWORD&keyword=%ED%86%B5%EC%98%8
+- yeogi-6534 | yeogi | 글래드 여의도 | https://www.yeogi.com/domestic-accommodations/6534
+- yeogi-13022 | yeogi | 나인트리 바이 파르나스 서울 명동 2 | https://www.yeogi.com/domestic-accommodations/13022
+- yeogi-7061 | yeogi | 네스트호텔 인천 | https://www.yeogi.com/domestic-accommodations/7061
+- yeogi-6489 | yeogi | 노보텔 앰배서더 수원 | https://www.yeogi.com/domestic-accommodations/6489
+- yeogi-53770 | yeogi | 마이다스 호텔&리조트 | https://www.yeogi.com/domestic-accommodations/53770
+- yeogi-75829 | yeogi | 엘리시안 강촌 리조트 | https://www.yeogi.com/domestic-accommodations/75829
+- yeogi-74511 | yeogi | 춘천 베어스호텔 | https://www.yeogi.com/domestic-accommodations/74511
+- yeogi-45239 | yeogi | 씨마크 호텔 | https://www.yeogi.com/domestic-accommodations/45239
+- yeogi-50405 | yeogi | 호텔 탑스텐 | https://www.yeogi.com/domestic-accommodations/50405
+- yeogi-6429 | yeogi | 마레몬스 호텔 | https://www.yeogi.com/domestic-accommodations/6429
+- yeogi-6770 | yeogi | 인터컨티넨탈 알펜시아 | https://www.yeogi.com/domestic-accommodations/6770
+- yeogi-6518 | yeogi | 켄싱턴호텔 평창 | https://www.yeogi.com/domestic-accommodations/6518
+- yeogi-12698 | yeogi | 대전 ICC호텔 | https://www.yeogi.com/domestic-accommodations/12698
+- yeogi-68374 | yeogi | 소노벨 천안 EAST동 | https://www.yeogi.com/domestic-accommodations/68374
+- yeogi-7496 | yeogi | 신라스테이 천안 | https://www.yeogi.com/domestic-accommodations/7496
+- yeogi-46710 | yeogi | 홀리데이 인 광주호텔 | https://www.yeogi.com/domestic-accommodations/46710
+- yeogi-90215 | yeogi | 브리브 광주 바이 롯데호텔 | https://www.yeogi.com/domestic-accommodations/90215
+- yeogi-66268 | yeogi | 베스트웨스턴 플러스 전주 | https://www.yeogi.com/domestic-accommodations/66268
+- yeogi-63188 | yeogi | 호텔 인터불고 대구 | https://www.yeogi.com/domestic-accommodations/63188
+- yeogi-6519 | yeogi | 인터불고 엑스코 호텔 | https://www.yeogi.com/domestic-accommodations/6519
+- yeogi-9854 | yeogi | 힐튼 경주 | https://www.yeogi.com/domestic-accommodations/9854
+- yeogi-6822 | yeogi | 경주 코오롱호텔 | https://www.yeogi.com/domestic-accommodations/6822
+- yeogi-7375 | yeogi | 라한호텔 포항 | https://www.yeogi.com/domestic-accommodations/7375
+- yeogi-8168 | yeogi | 호텔현대 바이 라한 울산 | https://www.yeogi.com/domestic-accommodations/8168
+- yeogi-10667 | yeogi | 파크 하얏트 부산 | https://www.yeogi.com/domestic-accommodations/10667
+- yeogi-45597 | yeogi | 신라스테이 해운대 | https://www.yeogi.com/domestic-accommodations/45597
+- yeogi-49850 | yeogi | 스탠포드 호텔앤리조트 통영 | https://www.yeogi.com/domestic-accommodations/49850
+- yeogi-79005 | yeogi | 사우스케이프 스파 앤 스위트 | https://www.yeogi.com/domestic-accommodations/79005
+- yeogi-6751 | yeogi | 메종 글래드 제주 | https://www.yeogi.com/domestic-accommodations/6751
+- yeogi-8194 | yeogi | 소노캄 제주 | https://www.yeogi.com/domestic-accommodations/8194
+- yeogi-7322 | yeogi | 신라스테이 제주 | https://www.yeogi.com/domestic-accommodations/7322
+- yeogi-59268 | yeogi | 유탑 마리나 호텔 & 리조트 여수 | https://www.yeogi.com/domestic-accommodations/59268
+- yeogi-65762 | yeogi | 여수 라마다 프라자 호텔 | https://www.yeogi.com/domestic-accommodations/65762
+- trip-carhire | tripcom | 트립닷컴 렌터카 | https://kr.trip.com/carhire/?locale=ko-KR
+- hotelscom-home | partnerize_hotelscom | 호텔스닷컴 | https://kr.hotels.com
+- expedia-home | partnerize_expedia | 익스피디아 | https://www.expedia.co.kr
+- staynmore-home | stay_and_more | 스테이앤모어 | https://staynmore.com/hotel/
+- kayak-home | kayak | 카약 | https://www.kayak.co.kr
+- flight-trip-tokyo | tripcom | 서울 도쿄 항공권 | https://kr.trip.com/flights/seoul-to-tokyo/tickets-sel-tyo/?locale=ko-KR
+- flight-trip-osaka | tripcom | 서울 오사카 항공권 | https://kr.trip.com/flights/seoul-to-osaka/tickets-sel-osa/?locale=ko-KR
+- flight-trip-fukuoka | tripcom | 서울 후쿠오카 항공권 | https://kr.trip.com/flights/seoul-to-fukuoka/tickets-sel-fuk/?locale=ko-KR
+- flight-trip-sapporo | tripcom | 서울 삿포로 항공권 | https://kr.trip.com/flights/seoul-to-sapporo/tickets-sel-spk/?locale=ko-KR
+- flight-trip-okinawa | tripcom | 서울 오키나와 항공권 | https://kr.trip.com/flights/seoul-to-okinawa/tickets-sel-oka/?locale=ko-KR
+- flight-trip-danang | tripcom | 서울 다낭 항공권 | https://kr.trip.com/flights/seoul-to-da-nang/tickets-sel-dad/?locale=ko-KR
+- flight-trip-nhatrang | tripcom | 서울 나트랑 항공권 | https://kr.trip.com/flights/seoul-to-nha-trang/tickets-sel-nha/?locale=ko-KR
+- flight-trip-phuquoc | tripcom | 서울 푸꾸옥 항공권 | https://kr.trip.com/flights/seoul-to-phu-quoc/tickets-sel-pqc/?locale=ko-KR
+- usimsa-home | usimsa | 유심사 프로모션 | https://www.usimsa.com/partners/136206
+- flight-ttang-danang | linkprice_ttang | 다낭 땡처리 항공권 | https://www.ttang.com/ttangair/search/ttang/list.do?arr0=DAD
+- flight-ttang-nhatrang | linkprice_ttang | 나트랑 땡처리 항공권 | https://www.ttang.com/ttangair/search/ttang/list.do?arr0=CXR
+- trip-airport | tripcom | 트립닷컴 | https://kr.trip.com/
+- agoda-804710 | agoda | 니시테츠 호텔 텐진, 후쿠오카, 일본 | https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_804710&pcs=1&hid=
+- agoda-804709 | agoda | 니시테츠 호텔 크룸 하카타, 후쿠오카, 일본 | https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_804709&pcs=1&hid=
+- kkday-18618 | kkday | USJ 익스프레스 패스 | https://www.kkday.com/product/18618?cid=14710&ud1=136206_803205
+- kkday-2247 | kkday | 유니버설 스튜디오 재팬 입장권 | https://www.kkday.com/product/2247?cid=14710&ud1=136206_803203
+- agoda-803186 | agoda | 루비 스타 다낭 센트럴 미케 비치, 다낭, 베트남 | https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_803186&pcs=1&hid=
+- agoda-732906 | agoda | 더 리츠 칼튼 도쿄, 도쿄 / 동경, 일본 | https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_732906&pcs=1&hid=
+- trip-705448 | tripcom | JR 큐슈 호텔 블러섬 후쿠오카 | https://kr.trip.com/hotels/fukuoka-hotel-detail-705448/jr-kyushu-hotel-blossom-fukuoka?All
+- trip-49507812 | tripcom | 호텔 몬토레 후쿠오카 | https://kr.trip.com/hotels/fukuoka-hotel-detail-49507812/hotel-monterey-fukuoka?Allianceid
+- trip-38934428 | tripcom | 더 블라썸 하카타 프리미어 호텔 - 후쿠오카 호텔 가격, 후기 | 트립닷컴 | https://kr.trip.com/hotels/fukuoka-hotel-detail-38934428/the-blossom-hakata-premier?Allian
+- trip-2803775 | tripcom | 더 파크 프론트 호텔 앳 유니버셜 스튜디오 재팬 호텔 후기, 예약 오사카 호텔 추천 | 트립닷컴 | https://kr.trip.com/hotels/osaka-hotel-detail-2803775/the-park-front-hotel-at-universal-st
+- trip-37082416 | tripcom | 호텔 한큐 레스파이어 오사카 호텔 - 오사카 호텔 가격, 후기 | 트립닷컴 | https://kr.trip.com/hotels/osaka-hotel-detail-37082416/hotel-hankyu-respire-osaka?Alliance
+- trip-688216 | tripcom | 호텔 몬토레 그라스미아 오사카 후기 및 특가 예약, 오사카 2026 | 트립닷컴 | https://kr.trip.com/hotels/osaka-hotel-detail-688216/hotel-monterey-grasmere-osaka?Allianc
+- trip-994472 | tripcom | 시부야 엑셀 호텔 도큐 호텔 후기, 예약 도쿄 호텔 추천 | 트립닷컴 | https://kr.trip.com/hotels/tokyo-hotel-detail-994472/shibuya-excel-hotel-tokyu?Allianceid=
+- trip-1841600 | tripcom | 호텔 그레이스리 신주쿠 후기, 가격 도쿄 호텔 추천 | 트립닷컴 | https://kr.trip.com/hotels/tokyo-hotel-detail-1841600/hotel-gracery-shinjuku?Allianceid=48
+- klook-28959 | klook | 후쿠오카 우미노나카미치 마린월드 입장권 - 클룩 Klook 한국 | https://affiliate.klook.com/redirect?aid=15500&aff_pid=136206_684278&aff_label1=136206_684
+- klook-19854 | klook | 후쿠오카 타워 입장권 - 클룩 Klook 한국 | https://affiliate.klook.com/redirect?aid=15500&aff_pid=136206_684277&aff_label1=136206_684
+- klook-94833 | klook | 후쿠오카 투어리스트 시티 패스 | https://affiliate.klook.com/redirect?aid=15500&aff_pid=136206_684275&aff_label1=136206_684
+- klook-82312 | klook | 오사카 주유패스/오사카 E-패스 - 클룩 Klook 한국 | https://affiliate.klook.com/redirect?aid=15500&aff_pid=136206_684274&aff_label1=136206_684
+- klook-3407 | klook | 오사카 유니버셜 스튜디오 재팬 익스프레스 패스 - 클룩 Klook 한국 | https://affiliate.klook.com/redirect?aid=15500&aff_pid=136206_684272&aff_label1=136206_684
+- klook-46604 | klook | 오사카 유니버셜 스튜디오 재팬 입장권 - 클룩 Klook 한국 | https://affiliate.klook.com/redirect?aid=15500&aff_pid=136206_684270&aff_label1=136206_684
+- klook-25300 | klook | 도쿄 팀랩 플래닛 입장권 - 클룩 Klook 한국 | https://affiliate.klook.com/redirect?aid=15500&aff_pid=136206_684268&aff_label1=136206_684
+- klook-41352 | klook | 도쿄 스카이트리® 입장권 - 클룩 Klook 한국 | https://affiliate.klook.com/redirect?aid=15500&aff_pid=136206_684266&aff_label1=136206_684
+- klook-70672 | klook | 도쿄 시부야 스카이 전망대 입장권 - 클룩 Klook 한국 | https://affiliate.klook.com/redirect?aid=15500&aff_pid=136206_684262&aff_label1=136206_684
+- agoda-684245 | agoda | 호텔 몬트레이 라 수르 후쿠오카, 후쿠오카, 일본 | https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_684245&pcs=1&hid=
+- agoda-684244 | agoda | 더 블라섬 하카타 프리미어, 후쿠오카, 일본 | https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_684244&pcs=1&hid=
+- agoda-684243 | agoda | 더 파크 프런트 호텔 앳 유니버설 스튜디오 재팬, 오사카, 일본 | https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_684243&pcs=1&hid=
+- agoda-684242 | agoda | 호텔 한큐 레스파이어 오사카, 오사카, 일본 | https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_684242&pcs=1&hid=
+- agoda-684241 | agoda | 호텔 몬토레 그라스미아 오사카, 오사카, 일본 | https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_684241&pcs=1&hid=
+- agoda-684234 | agoda | JR 큐슈 호텔 블로섬 하카타 센트럴, 후쿠오카, 일본 | https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_684234&pcs=1&hid=
+- agoda-684229 | agoda | 시부야 엑셀 호텔 도큐, 도쿄 / 동경, 일본 | https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_684229&pcs=1&hid=
+- agoda-684222 | agoda | 호텔 그레이스리 신주쿠, 도쿄 / 동경, 일본 | https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_684222&pcs=1&hid=
+- trip-gojapan | tripcom | 트립닷컴 GO 재팬 일본 입장권·교통 | https://kr.trip.com/sale/w/37676/gojapan.html?locale=ko-KR
+- flight-trip-bangkok | tripcom | 서울-방콕 항공권 | https://kr.trip.com/flights/seoul-to-bangkok/tickets-sel-bkk/?locale=ko-KR
+- hotel-trip-beijing | tripcom | 베이징 호텔 목록 | https://kr.trip.com/hotels/list?city=1&locale=ko-KR
+- hotel-trip-shanghai | tripcom | 상하이 호텔 목록 | https://kr.trip.com/hotels/list?city=2&locale=ko-KR
+- hotel-trip-qingdao | tripcom | 칭다오 호텔 목록 | https://kr.trip.com/hotels/list?city=7&locale=ko-KR
+- hotel-trip-kaohsiung | tripcom | 가오슝 호텔 목록 | https://kr.trip.com/hotels/list?city=720&locale=ko-KR
+- hotel-trip-taichung | tripcom | 타이중 호텔 목록 | https://kr.trip.com/hotels/list?city=3849&locale=ko-KR
+- hotel-trip-tainan | tripcom | 타이난 호텔 목록 | https://kr.trip.com/hotels/list?city=3847&locale=ko-KR
+- hotel-trip-hochiminh | tripcom | 호찌민 호텔 목록 | https://kr.trip.com/hotels/list?city=301&locale=ko-KR
+- flight-trip-taipei | tripcom | 서울-타이베이 항공권 | https://kr.trip.com/flights/seoul-to-taipei/tickets-sel-tpe/?locale=ko-KR
+- flight-trip-kaohsiung | tripcom | 서울-가오슝 항공권 | https://kr.trip.com/flights/seoul-to-kaohsiung/tickets-sel-khh/?locale=ko-KR
+- flight-trip-hanoi | tripcom | 서울-하노이 항공권 | https://kr.trip.com/flights/seoul-to-hanoi/tickets-sel-han/?locale=ko-KR
+- flight-trip-hochiminh | tripcom | 서울-호찌민 항공권 | https://kr.trip.com/flights/seoul-to-ho-chi-minh-city/tickets-sel-sgn/?locale=ko-KR
+- flight-trip-phuket | tripcom | 서울-푸켓 항공권 | https://kr.trip.com/flights/seoul-to-phuket/tickets-sel-hkt/?locale=ko-KR
+- flight-trip-chiangmai | tripcom | 서울-치앙마이 항공권 | https://kr.trip.com/flights/seoul-to-chiang-mai/tickets-sel-cnx/?locale=ko-KR
+- flight-trip-shanghai | tripcom | 서울-상하이 항공권 | https://kr.trip.com/flights/seoul-to-shanghai/tickets-sel-sha/?locale=ko-KR
+- flight-trip-beijing | tripcom | 서울-베이징 항공권 | https://kr.trip.com/flights/seoul-to-beijing/tickets-sel-bjs/?locale=ko-KR
+- flight-trip-qingdao | tripcom | 서울-칭다오 항공권 | https://kr.trip.com/flights/seoul-to-qingdao/tickets-sel-tao/?locale=ko-KR
+- myrealtrip-mysim | myrealtrip | 마이리얼트립 마이심 eSIM | https://www.myrealtrip.com/mysim
+- myrealtrip-mysim-open | myrealtrip | 마이심 오픈 특가 | https://www.myrealtrip.com/promotions/mysim-open
+- myrealtrip-pkc | myrealtrip | 마이리얼트립 패키지 | https://www.myrealtrip.com/pkc

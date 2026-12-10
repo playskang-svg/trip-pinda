@@ -1,6 +1,8 @@
 // Codes and conditions below were read from the 3hoursahead studio promotion pages on 2026-11-01.
 // Titles must not contain the two partner names whose programs forbid them in content titles (see README).
 export const VERIFIED = '2026-11-01T03:00:00.000Z'
+// When the deal codes were last read from the studio. Kept apart from VERIFIED so post dates do not move.
+export const DEALS_VERIFIED = '2026-12-10T12:00:00.000Z'
 const END_2026 = '2026-12-31'
 
 type Text = string | { text: string; link: string }
@@ -72,17 +74,26 @@ export const partners = [
   { slug: 'usimsa', name: '유심사', logoOf: '유심사', categories: ['esim'], link: 'usimsa-home', blurb: '해외 이심과 유심을 판매합니다.' },
   { slug: 'holafly', name: 'Holafly', logoOf: '올라플라이', categories: ['esim'], link: 'holafly-home', blurb: '해외 데이터 무제한 이심을 판매합니다.' },
   { slug: 'lounge', name: '더라운지', logoOf: '더라운지', categories: ['esim'], link: 'lounge-home', blurb: '국내 공항 라운지 이용권과 이심을 판매합니다.' },
+  { slug: 'myrealtrip', name: '마이리얼트립', logoOf: '마이리얼트립', categories: ['esim', 'package', 'tours'], link: 'myrealtrip-mysim', blurb: '여행지별 이심과 패키지, 현지 투어를 찾습니다.' },
   { slug: 'hanatour', name: '하나투어', logoOf: '하나투어', categories: ['package'], link: 'hanatour-home', blurb: '해외 패키지여행을 찾습니다.' },
 ]
 
 export const deals = [
-  // Read from the studio promotion pages on 2026-11-02. Replace the coupon pack link and dates when the month changes.
-  { title: '국내 숙소 쿠폰팩', partner: 'yeogi', category: 'hotels', type: 'event', benefit: '최대 10%, 최대 5만 원 할인', code: null, conditions: '국내 숙소 예약 시점별 최대 10% 할인, 8만 원 이상 결제 시 최대 5만 원 할인. 쿠폰 페이지에서 받아 11월 30일까지 쓸 수 있습니다.', endsAt: '2026-11-30', link: 'yeogi-coupon-1130', featured: true, order: 28 },
-  { title: '아고다 신규 회원 12% 할인코드', partner: 'agoda', category: 'hotels', type: 'code', benefit: '12% 할인, 최대 $50', code: 'NEWMOMENT12', conditions: '아고다 신규 회원, 로그인 후 적용. 이 사이트의 링크로 들어간 페이지에서만 적용됩니다. 투숙은 2027년 6월 30일까지입니다.', endsAt: '2026-11-30', link: 'agoda-home', featured: false, order: 33 },
-  { title: '아고다 해외 숙소 8% 할인코드', partner: 'agoda', category: 'hotels', type: 'code', benefit: '8% 할인, 최대 $30', code: 'MOMENT08AGD', conditions: '해외여행 한정, 전체 회원, 로그인 후 적용. 이 사이트의 링크로 들어간 페이지에서만 적용됩니다.', endsAt: '2026-11-30', link: 'agoda-home', featured: false, order: 34 },
+  // Read from the studio promotion pages on 2026-12-10 (board 455, 443, 425, 423, 444, 453, 322). Replace the coupon pack text and dates when the month changes.
+  // The coupon pack keeps the same event page (aevno 4869) every month, so the yeogi-coupon-1130 link still lands on the December pack.
+  { title: '국내 숙소 쿠폰팩', partner: 'yeogi', category: 'hotels', type: 'event', benefit: '최대 13%, 최대 5만 원 할인', code: null, conditions: '60일 전 예약 최대 13%, 30~59일 전 최대 8%(10만 원 이상), 1~29일 전 최대 7%(8만 원 이상), 할인 한도 5만 원. 쿠폰 페이지에서 받아 12월 31일까지 쓸 수 있습니다.', endsAt: '2026-12-31', link: 'yeogi-coupon-1130', featured: true, order: 28 },
+  { title: '해외 숙소 쿠폰팩', partner: 'yeogi', category: 'hotels', type: 'event', benefit: '최대 12%, 최대 30만 원 할인', code: null, conditions: '10만 원 이상 최대 8%(한도 2만 원), 60만 원 이상 최대 9%(6만 원), 130만 원 이상 최대 10%(13만 원), 250만 원 이상 최대 12%(30만 원). 쿠폰 페이지에서 받아 12월 31일까지 쓸 수 있습니다.', endsAt: '2026-12-31', link: 'yeogi-coupon-1130', featured: false, order: 29 },
+  { title: '아고다 신규 회원 12% 할인코드', partner: 'agoda', category: 'hotels', type: 'code', benefit: '12% 할인, 최대 $50', code: 'NEWMOMENT12', conditions: '아고다 신규 회원, 로그인 후 적용. 이 사이트의 링크로 들어간 페이지에서만 적용되고 일부 숙소는 제외됩니다. 코드는 12월 31일까지, 투숙은 2027년 6월 30일까지입니다.', endsAt: END_2026, link: 'agoda-home', featured: false, order: 33 },
+  { title: '아고다 해외 숙소 8% 할인코드', partner: 'agoda', category: 'hotels', type: 'code', benefit: '8% 할인, 최대 $30', code: 'MOMENT08AGD', conditions: '해외 숙소 한정, 전체 회원, 로그인 후 적용. 이 사이트의 링크로 들어간 페이지에서만 적용되고 일부 숙소는 제외됩니다. 투숙은 2027년 6월 30일까지입니다.', endsAt: END_2026, link: 'agoda-home', featured: false, order: 34 },
   { title: '5만 원 이상 전 상품 쿠폰', partner: 'klook', category: 'tours', type: 'code', benefit: '2,000원 할인', code: '세시간전2600001', conditions: '5만 원 이상 구매 시. 일부 상품 제외, 계정당 1회, 예산 소진 시 종료될 수 있습니다.', endsAt: END_2026, link: 'klook-coupon', featured: true, order: 1, image: 'klook-coupon-1' },
   { title: '10만 원 이상 전 상품 쿠폰', partner: 'klook', category: 'tours', type: 'code', benefit: '3,000원 할인', code: '세시간전2600002', conditions: '10만 원 이상 구매 시. 일부 상품 제외, 계정당 1회, 예산 소진 시 종료될 수 있습니다.', endsAt: END_2026, link: 'klook-coupon', featured: false, order: 2, image: 'klook-coupon-2' },
   { title: '20만 원 이상 전 상품 쿠폰', partner: 'klook', category: 'tours', type: 'code', benefit: '7,000원 할인', code: '세시간전2600003', conditions: '20만 원 이상 구매 시. 일부 상품 제외, 계정당 1회, 예산 소진 시 종료될 수 있습니다.', endsAt: END_2026, link: 'klook-coupon', featured: true, order: 3, image: 'klook-coupon-3' },
+  { title: '일본 호텔 20% 할인코드', partner: 'klook', category: 'hotels', type: 'code', benefit: '20% 할인, 최대 6만 원', code: '일본호텔20%KLK', conditions: '일본 호텔 상품, 최소 결제 금액 없음. 선착순으로 마감될 수 있고 일부 숙소는 제외됩니다.', endsAt: END_2026, link: 'klook-coupon', featured: true, order: 3.5 },
+  { title: '12월 전 상품 7,000원 할인코드', partner: 'kkday', category: 'tours', type: 'code', benefit: '7,000원 할인', code: '3HOURS26067K', conditions: '10만 원 이상 구매 시. 이 사이트의 링크로 들어간 KKday 페이지에서만 적용되고, 일부 상품은 제외되며 다른 쿠폰과 중복할 수 없습니다.', endsAt: END_2026, link: 'kkday-2247', featured: true, order: 3.6 },
+  { title: '겨울 공용 쿠폰 1만 원', partner: 'kkday', category: 'tours', type: 'code', benefit: '1만 원 할인', code: 'KKWINTER10K', conditions: '20만 원 이상 구매 시. 같은 기간 KKWINTER5K(10만 원 이상 5천 원), KKWINTER2K(5만 원 이상 2천 원)도 있습니다. 다른 쿠폰과 중복할 수 없습니다.', endsAt: END_2026, link: 'kkday-18618', featured: false, order: 3.7 },
+  { title: '항공권 3% 할인코드', partner: 'tripcom', category: 'flights', type: 'code', benefit: '3% 할인, 최대 1만 2천 원', code: '3HAFLT3', conditions: '12월 31일까지 예약, 2027년 12월 31일까지 출발. 계정당 기간 내 최대 10회, 최소 결제 금액 없음. 세금을 뺀 운임에 적용되고 일부 항공사는 제외됩니다. 원화 결제만 적용됩니다.', endsAt: END_2026, link: 'trip-home', featured: true, order: 3.8 },
+  { title: '일본 입장권 15% 할인코드', partner: 'tripcom', category: 'tours', type: 'code', benefit: '15% 할인, 최대 1만 7천 원', code: 'JPTK15', conditions: '일본 입장권 상품. 유니버설 스튜디오 재팬은 제외, 도쿄 디즈니랜드는 적용됩니다. 선착순 수량이 끝나면 먼저 마감됩니다.', endsAt: END_2026, link: 'trip-gojapan', featured: true, order: 3.9 },
+  { title: '일본 교통 15% 할인코드', partner: 'tripcom', category: 'transport', type: 'code', benefit: '15% 할인, 최대 1만 7천 원', code: 'JPTP15', conditions: '일본 교통 상품. JR 패스와 오사카 주유패스는 제외됩니다. 선착순 수량이 끝나면 먼저 마감됩니다.', endsAt: END_2026, link: 'trip-gojapan', featured: false, order: 3.95 },
   { title: '액티비티 할인코드', partner: 'tripcom', category: 'tours', type: 'code', benefit: '7% 할인, 최대 1만 원', code: 'trippa07', conditions: '사용 횟수와 최소 결제 금액 제한 없음. 원화 결제만 적용됩니다.', endsAt: END_2026, link: 'trip-coupon-activity', featured: false, order: 4 },
   { title: '렌터카 10% 할인코드', partner: 'tripcom', category: 'rentcar', type: 'code', benefit: '10% 할인, 최대 4만 원', code: 'TRIPCAR26KR', conditions: '계정당 최대 2회, 최소 결제 금액 없음. 다른 쿠폰과 중복할 수 없고 원화 결제만 적용됩니다.', endsAt: END_2026, link: 'trip-carhire', featured: true, order: 5 },
   { title: '렌터카 3일 이상 12% 할인코드', partner: 'tripcom', category: 'rentcar', type: 'code', benefit: '12% 할인, 한도 없음', code: 'TRIPCAR12', conditions: '3일(72시간) 이상 예약 시, 계정당 1회. 원화 결제만 적용됩니다.', endsAt: END_2026, link: 'trip-carhire', featured: true, order: 6 },
@@ -93,6 +104,7 @@ export const deals = [
   { title: '중국 노선 항공권 쿠폰', partner: 'traveloka', category: 'flights', type: 'code', benefit: '1만 원 할인', code: 'KRCNFL', conditions: '50만 원 이상 결제 시. 로그인 후 사용, 원화 결제만, 다른 쿠폰과 중복할 수 없습니다.', endsAt: END_2026, link: 'traveloka-china', featured: false, order: 11, image: 'traveloka-china' },
   { title: '후쿠오카 요카버스 투어 쿠폰', partner: 'kkday', category: 'tours', type: 'code', benefit: '최대 50% 할인', code: 'GOFUKUOKA', conditions: '요카버스 프로모션 페이지 상품에만 적용됩니다. 다른 쿠폰과 중복할 수 없고 한국 회원 대상입니다.', endsAt: '2027-02-28', link: 'kkday-yokabus', featured: true, order: 12, image: 'kkday-yokabus' },
   { title: '이심·유심 자동 할인', partner: 'usimsa', category: 'esim', type: 'auto', benefit: '20% 할인', code: null, conditions: '이 경로로 들어가 구매하면 코드 없이 20%가 할인됩니다.', endsAt: null, link: 'usimsa-home', featured: true, order: 20 },
+  { title: '마이심 이심 오픈 특가', partner: 'myrealtrip', category: 'esim', type: 'event', benefit: '오픈 특가', code: null, conditions: '마이리얼트립 마이심 오픈 특가 페이지의 이심 상품입니다. 할인 폭과 대상 국가는 페이지에서 확인하세요.', endsAt: END_2026, link: 'myrealtrip-mysim-open', featured: false, order: 22 },
   { title: '무제한 이심 자동 할인', partner: 'holafly', category: 'esim', type: 'auto', benefit: '5% 할인', code: null, conditions: '이 경로로 들어가 구매하면 코드 없이 5%가 할인됩니다.', endsAt: null, link: 'holafly-home', featured: false, order: 21 },
   { title: '매월 1~10일 더블쿠폰 핫세일', partner: 'yeogi', category: 'hotels', type: 'event', benefit: '할인 쿠폰 + 추가 쿠폰', code: null, conditions: '매월 1일부터 10일까지 열리는 국내 호텔·펜션 쿠폰 이벤트입니다.', endsAt: null, link: 'yeogi-double', featured: true, order: 30 },
   { title: '국내여행 오픈런', partner: 'yeogi', category: 'hotels', type: 'event', benefit: '주간 특가', code: null, conditions: '매주 국내 호텔과 레저·티켓 특가가 바뀝니다.', endsAt: null, link: 'yeogi-domestic', featured: false, order: 31 },
@@ -227,7 +239,7 @@ export const posts: {
 }[] = [
   {
     slug: 'klook-coupon-guide',
-    title: '클룩 할인코드 11월, 쿠폰 3종 결제 금액별로 고르는 법',
+    title: '클룩 할인코드 12월, 쿠폰 3종 결제 금액별로 고르는 법',
     hook: '20만 원 결제에 2천 원 쿠폰을 쓰면 5천 원을 놓칩니다.',
     summary: '5만 원 이상은 2천 원, 10만 원 이상은 3천 원, 20만 원 이상은 7천 원 코드를 쓰면 됩니다. 2026년 12월 31일까지입니다.',
     category: 'tours',
@@ -243,6 +255,9 @@ export const posts: {
       { h2: '주의할 점' },
       { p: '예산이 떨어지면 기간 안에도 쿠폰이 끝날 수 있습니다. 취소하거나 환불해도 쓴 쿠폰은 돌아오지 않습니다.' },
       { p: '여러 명 입장권을 합쳐 20만 원을 넘기면 7,000원 코드를 쓸 수 있습니다. 나눠서 결제하면 그만큼 손해입니다.' },
+      { h2: '일본 호텔은 20% 코드가 따로 있습니다' },
+      { p: '12월에는 일본 호텔 전용 코드 일본호텔20%KLK가 열려 있습니다. 최소 결제 금액 없이 20%, 최대 6만 원까지 빠지고 2026년 12월 31일까지입니다. 선착순이라 일찍 닫힐 수 있습니다.' },
+      { cta: { hook: '일본 호텔은 전 상품 쿠폰보다 20% 코드가 훨씬 큽니다.', name: '클룩 쿠폰 페이지', button: '클룩에서 코드 쓰기', link: 'klook-coupon' } },
     ],
   },
   {
@@ -365,7 +380,7 @@ export const posts: {
   },
   {
     slug: 'esim-auto-discount',
-    title: '유심사 할인쿠폰 11월, 코드 없이 20% 받는 경로',
+    title: '유심사 할인쿠폰 12월, 코드 없이 20% 받는 경로',
     hook: '코드를 넣지 않아도 들어가는 경로만으로 할인이 붙습니다.',
     summary: '유심사는 이 경로로 들어가면 20%, Holafly는 5%가 자동 할인됩니다. 코드 입력이 필요 없습니다.',
     category: 'esim',

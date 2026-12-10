@@ -1149,5 +1149,131 @@
   "program": "agoda",
   "landing": "https://www.agoda.com/partners/partnersearch.aspx?cid=1917980&tag=136206_684222&pcs=1&hid=706347",
   "reused": true
+ },
+ "trip-gojapan": {
+  "url": "https://3ha.in/r/1054401",
+  "title": "트립닷컴 GO 재팬 일본 입장권·교통",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/sale/w/37676/gojapan.html?locale=ko-KR"
+ },
+ "flight-trip-bangkok": {
+  "url": "https://3ha.in/r/1054404",
+  "title": "서울-방콕 항공권",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/flights/seoul-to-bangkok/tickets-sel-bkk/?locale=ko-KR"
+ },
+ "hotel-trip-beijing": {
+  "url": "https://3ha.in/r/1054430",
+  "title": "베이징 호텔 목록",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/hotels/list?city=1&locale=ko-KR"
+ },
+ "hotel-trip-shanghai": {
+  "url": "https://3ha.in/r/1054431",
+  "title": "상하이 호텔 목록",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/hotels/list?city=2&locale=ko-KR"
+ },
+ "hotel-trip-qingdao": {
+  "url": "https://3ha.in/r/1054432",
+  "title": "칭다오 호텔 목록",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/hotels/list?city=7&locale=ko-KR"
+ },
+ "hotel-trip-kaohsiung": {
+  "url": "https://3ha.in/r/1054433",
+  "title": "가오슝 호텔 목록",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/hotels/list?city=720&locale=ko-KR"
+ },
+ "hotel-trip-taichung": {
+  "url": "https://3ha.in/r/1054434",
+  "title": "타이중 호텔 목록",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/hotels/list?city=3849&locale=ko-KR"
+ },
+ "hotel-trip-tainan": {
+  "url": "https://3ha.in/r/1054436",
+  "title": "타이난 호텔 목록",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/hotels/list?city=3847&locale=ko-KR"
+ },
+ "hotel-trip-hochiminh": {
+  "url": "https://3ha.in/r/1054440",
+  "title": "호찌민 호텔 목록",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/hotels/list?city=301&locale=ko-KR"
+ },
+ "flight-trip-taipei": {
+  "url": "https://3ha.in/r/1054441",
+  "title": "서울-타이베이 항공권",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/flights/seoul-to-taipei/tickets-sel-tpe/?locale=ko-KR"
+ },
+ "flight-trip-kaohsiung": {
+  "url": "https://3ha.in/r/1054443",
+  "title": "서울-가오슝 항공권",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/flights/seoul-to-kaohsiung/tickets-sel-khh/?locale=ko-KR"
+ },
+ "flight-trip-hanoi": {
+  "url": "https://3ha.in/r/1054444",
+  "title": "서울-하노이 항공권",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/flights/seoul-to-hanoi/tickets-sel-han/?locale=ko-KR"
+ },
+ "flight-trip-hochiminh": {
+  "url": "https://3ha.in/r/1054445",
+  "title": "서울-호찌민 항공권",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/flights/seoul-to-ho-chi-minh-city/tickets-sel-sgn/?locale=ko-KR"
+ },
+ "flight-trip-phuket": {
+  "url": "https://3ha.in/r/1054446",
+  "title": "서울-푸켓 항공권",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/flights/seoul-to-phuket/tickets-sel-hkt/?locale=ko-KR"
+ },
+ "flight-trip-chiangmai": {
+  "url": "https://3ha.in/r/1054448",
+  "title": "서울-치앙마이 항공권",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/flights/seoul-to-chiang-mai/tickets-sel-cnx/?locale=ko-KR"
+ },
+ "flight-trip-shanghai": {
+  "url": "https://3ha.in/r/1054449",
+  "title": "서울-상하이 항공권",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/flights/seoul-to-shanghai/tickets-sel-sha/?locale=ko-KR"
+ },
+ "flight-trip-beijing": {
+  "url": "https://3ha.in/r/1054450",
+  "title": "서울-베이징 항공권",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/flights/seoul-to-beijing/tickets-sel-bjs/?locale=ko-KR"
+ },
+ "flight-trip-qingdao": {
+  "url": "https://3ha.in/r/1054451",
+  "title": "서울-칭다오 항공권",
+  "program": "tripcom",
+  "landing": "https://kr.trip.com/flights/seoul-to-qingdao/tickets-sel-tao/?locale=ko-KR"
+ },
+ "myrealtrip-mysim": {
+  "url": "https://3ha.in/r/1054454",
+  "title": "마이리얼트립 마이심 eSIM",
+  "program": "myrealtrip",
+  "landing": "https://www.myrealtrip.com/mysim"
+ },
+ "myrealtrip-mysim-open": {
+  "url": "https://3ha.in/r/1054455",
+  "title": "마이심 오픈 특가",
+  "program": "myrealtrip",
+  "landing": "https://www.myrealtrip.com/promotions/mysim-open"
+ },
+ "myrealtrip-pkc": {
+  "url": "https://3ha.in/r/1054456",
+  "title": "마이리얼트립 패키지",
+  "program": "myrealtrip",
+  "landing": "https://www.myrealtrip.com/pkc"
  }
 }

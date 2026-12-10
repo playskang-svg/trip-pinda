@@ -1,0 +1,30 @@
+- deal key: 국내 숙소 쿠폰팩 | partner yeogi | 국내 숙소 쿠폰팩 | 최대 13%, 최대 5만 원 할인
+- deal key: 해외 숙소 쿠폰팩 | partner yeogi | 해외 숙소 쿠폰팩 | 최대 12%, 최대 30만 원 할인
+- deal key: NEWMOMENT12 | partner agoda | 아고다 신규 회원 12% 할인코드 | 12% 할인, 최대 $50
+- deal key: MOMENT08AGD | partner agoda | 아고다 해외 숙소 8% 할인코드 | 8% 할인, 최대 $30
+- deal key: 세시간전2600001 | partner klook | 5만 원 이상 전 상품 쿠폰 | 2,000원 할인
+- deal key: 세시간전2600002 | partner klook | 10만 원 이상 전 상품 쿠폰 | 3,000원 할인
+- deal key: 세시간전2600003 | partner klook | 20만 원 이상 전 상품 쿠폰 | 7,000원 할인
+- deal key: 일본호텔20%KLK | partner klook | 일본 호텔 20% 할인코드 | 20% 할인, 최대 6만 원
+- deal key: 3HOURS26067K | partner kkday | 12월 전 상품 7,000원 할인코드 | 7,000원 할인
+- deal key: KKWINTER10K | partner kkday | 겨울 공용 쿠폰 1만 원 | 1만 원 할인
+- deal key: 3HAFLT3 | partner tripcom | 항공권 3% 할인코드 | 3% 할인, 최대 1만 2천 원
+- deal key: JPTK15 | partner tripcom | 일본 입장권 15% 할인코드 | 15% 할인, 최대 1만 7천 원
+- deal key: JPTP15 | partner tripcom | 일본 교통 15% 할인코드 | 15% 할인, 최대 1만 7천 원
+- deal key: trippa07 | partner tripcom | 액티비티 할인코드 | 7% 할인, 최대 1만 원
+- deal key: TRIPCAR26KR | partner tripcom | 렌터카 10% 할인코드 | 10% 할인, 최대 4만 원
+- deal key: TRIPCAR12 | partner tripcom | 렌터카 3일 이상 12% 할인코드 | 12% 할인, 한도 없음
+- deal key: TRIPAIRPORT | partner tripcom | 공항 픽업·샌딩 할인코드 | 10% 할인, 최대 1만 3천 원
+- deal key: 3HRSN | partner traveloka | 항공권 앱 전용 할인코드 | 최대 5만 원 할인
+- deal key: 3HRSNWEB | partner traveloka | 항공권 PC 전용 할인코드 | 2,500원 할인
+- deal key: KRCN50 | partner traveloka | 중국 노선 월요일 선착순 쿠폰 | 50% 할인, 최대 5만 원
+- deal key: KRCNFL | partner traveloka | 중국 노선 항공권 쿠폰 | 1만 원 할인
+- deal key: GOFUKUOKA | partner kkday | 후쿠오카 요카버스 투어 쿠폰 | 최대 50% 할인
+- deal key: 이심·유심 자동 할인 | partner usimsa | 이심·유심 자동 할인 | 20% 할인
+- deal key: 마이심 이심 오픈 특가 | partner myrealtrip | 마이심 이심 오픈 특가 | 오픈 특가
+- deal key: 무제한 이심 자동 할인 | partner holafly | 무제한 이심 자동 할인 | 5% 할인
+- deal key: 매월 1~10일 더블쿠폰 핫세일 | partner yeogi | 매월 1~10일 더블쿠폰 핫세일 | 할인 쿠폰 + 추가 쿠폰
+- deal key: 국내여행 오픈런 | partner yeogi | 국내여행 오픈런 | 주간 특가
+- deal key: 해외여행 오픈런 | partner yeogi | 해외여행 오픈런 | 금요일 특가
+- deal key: 해외 숙소 최저가 보상제 | partner yeogi | 해외 숙소 최저가 보상제 | 차액 2배 포인트
+- deal key: 중국 여행 888 특가전 | partner klook | 중국 여행 888 특가전 | 8% 할인 특가

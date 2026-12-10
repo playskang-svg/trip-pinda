@@ -1243,6 +1243,7 @@
   "slug": "hochiminh",
   "klookOnly": false,
   "links": {
+   "hotelTrip": "hotel-trip-hochiminh",
    "hotelAgoda": "hotel-agoda-hochiminh",
    "flightTrip": "flight-trip-hochiminh",
    "tourKkday": "tour-kkday-hochiminh",

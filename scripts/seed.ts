@@ -15,6 +15,7 @@ import {
   navigation,
   pages,
   partners,
+  DEALS_VERIFIED,
   photos,
   posts as guidePosts,
   VERIFIED,
@@ -40,7 +41,14 @@ const reviewSlugs = new Set(reviews.map((post) => post.slug))
 const BLOG_VERIFIED = '2026-11-03T12:00:00.000Z'
 const blog = fs.existsSync(path.resolve('scripts', 'blog.json')) ? readJson<(typeof blogPosts)[number][]>('blog.json') : []
 const blogSlugs = new Set(blog.map((post) => post.slug))
-const posts = [...blog, ...reviews, ...trendPosts, ...blogPosts, ...guidePosts]
+// Country batches written from Naver keyword data on 2026-12-10 (scripts/posts/<country>-<part>.json).
+const COUNTRY_VERIFIED = '2026-12-10T12:00:00.000Z'
+const POSTS_DIR = path.resolve('scripts', 'posts')
+const countryPosts: (typeof blogPosts)[number][] = fs.existsSync(POSTS_DIR)
+  ? fs.readdirSync(POSTS_DIR).filter((f) => f.endsWith('.json')).sort().flatMap((f) => readJson<(typeof blogPosts)[number][]>(path.join('posts', f)))
+  : []
+const countrySlugs = new Set(countryPosts.map((post) => post.slug))
+const posts = [...countryPosts, ...blog, ...reviews, ...trendPosts, ...blogPosts, ...guidePosts]
 
 // These programs pay nothing for content whose title carries their brand name.
 for (const { title } of [...posts, ...pages, ...categories]) {
@@ -195,6 +203,8 @@ console.log('links', Object.keys(linkIds).length)
 
 const media: Record<string, number> = {}
 const reviewPhotos = [...blog, ...reviews].map((post) => [post.hero, post.title] as const)
+// City photos that are not in the shared photo list, used as heroes by the country batches.
+for (const post of countryPosts) if (!(post.hero in photos)) reviewPhotos.push([post.hero, post.title] as const)
 for (const [name, alt] of [...Object.entries(photos), ...reviewPhotos]) {
   if (media[name]) continue
   media[name] = await uploadOnce(path.join(PHOTO_DIR, `${name}.webp`), alt)
@@ -239,7 +249,7 @@ for (const deal of deals) {
       partner: partnerId,
       affiliateLink: linkIds[link],
       image: image ? publicFile(`/deals/${image}.webp`) : undefined,
-      verifiedAt: VERIFIED,
+      verifiedAt: DEALS_VERIFIED,
     },
   )
   // Posts name a deal by its code, or by title or partner name when it has no code.
@@ -341,9 +351,9 @@ for (const [index, post] of posts.entries()) {
         if (!dealIds[key]) throw new Error(`post ${post.slug}: unknown deal ${key}`)
         return dealIds[key]
       }),
-      verifiedAt: blogSlugs.has(post.slug) ? BLOG_VERIFIED : reviewSlugs.has(post.slug) ? REVIEW_VERIFIED : VERIFIED,
+      verifiedAt: countrySlugs.has(post.slug) ? COUNTRY_VERIFIED : blogSlugs.has(post.slug) ? BLOG_VERIFIED : reviewSlugs.has(post.slug) ? REVIEW_VERIFIED : VERIFIED,
       // Spaced by a minute so the newest-first list keeps the planned order.
-      publishedAt: new Date(Date.parse(VERIFIED) - index * 60_000).toISOString(),
+      publishedAt: new Date(Date.parse(countrySlugs.has(post.slug) ? COUNTRY_VERIFIED : VERIFIED) - index * 60_000).toISOString(),
       _status: 'published',
     },
   )

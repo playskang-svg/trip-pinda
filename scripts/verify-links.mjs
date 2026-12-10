@@ -30,6 +30,7 @@ const HOSTS = {
   kayak: ['kayak'],
   kayak_hotelscombined: ['hotelscombined', 'kayak'],
   zzimcar: ['zzimcar'],
+  myrealtrip: ['myrealtrip.com', 'myrealt.rip'],
 }
 
 const links = JSON.parse(readFileSync('scripts/links.json', 'utf8'))
@@ -44,7 +45,7 @@ for (let i = 0; i < entries.length; i += 8) {
       const hosts = HOSTS[link.program] ?? []
       const hostOk = hosts.some((h) => location.includes(h))
       // Partner-specific redirects (onelink, partner pages) do not always expose the AID in the URL.
-      const aidOk = location.includes(AID) || ['yeogi', 'usimsa', 'hanatour', 'ebridge'].includes(link.program)
+      const aidOk = location.includes(AID) || ['yeogi', 'usimsa', 'hanatour', 'ebridge', 'myrealtrip'].includes(link.program)
       checked += 1
       if (!hostOk || !aidOk) {
         bad += 1
