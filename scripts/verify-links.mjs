@@ -33,7 +33,22 @@ const HOSTS = {
   myrealtrip: ['myrealtrip.com', 'myrealt.rip'],
 }
 
+// 경고(2026-12-10): 3ha.in 에 요청을 보내면 HEAD·GET 모두 세시간전에서 '클릭'으로 집계된다.
+// 이 스크립트가 207개 링크를 한 번에 열어 실적을 부풀렸다(자기 클릭 = 약관 위반 위험).
+// 기본은 네트워크 없이 형식만 검사한다. 리다이렉트 확인은 스튜디오 API(/affiliate-links 의 productUrl)로 하고,
+// 정말 실제 요청이 필요하면 ALLOW_AFFILIATE_CLICK=1 node scripts/verify-links.mjs --live (링크 몇 개만, 자기 클릭임을 알고).
+const LIVE = process.argv.includes('--live') && process.env.ALLOW_AFFILIATE_CLICK === '1'
 const links = JSON.parse(readFileSync('scripts/links.json', 'utf8'))
+if (!LIVE) {
+  let badFmt = 0
+  const all = Object.entries(links).filter(([, l]) => l.url)
+  for (const [slug, l] of all) {
+    const ok = /^https:\/\/3ha\.in\/r\/\d+$/.test(l.url) || !l.url.includes('3ha.in')
+    if (!ok || (l.url.includes('3ha.in') && !HOSTS[l.program])) { badFmt += 1; console.log('FORMAT', slug, l.url, l.program) }
+  }
+  console.log(`offline check ${all.length}, format issues ${badFmt} (3ha.in 은 요청하지 않음)`)
+  process.exit(badFmt ? 1 : 0)
+}
 let bad = 0
 let checked = 0
 const entries = Object.entries(links).filter(([, link]) => link.url)
