@@ -11,7 +11,7 @@ import { PostList } from '@/components/PostList'
 import { ProductGrid } from '@/components/ProductGrid'
 import { ShareBar } from '@/components/ShareBar'
 import { getDomesticDeals } from '@/lib/deals'
-import { isDomestic, REVIEWS_BY_CITY } from '@/lib/korea'
+import { isDomestic, LOCAL_GUIDES, REVIEWS_BY_CITY } from '@/lib/korea'
 import { getClient, publishedWhere, SITE_URL } from '@/lib/payload'
 import { pageMeta } from '@/lib/seo'
 
@@ -57,6 +57,7 @@ export default async function DestinationPage({ params }: Props) {
   const domestic = isDomestic(item)
   const title = domestic ? `${item.name} 호텔·숙소 할인` : `${item.name} 여행 할인`
   const reviewSlugs = REVIEWS_BY_CITY[item.slug] ?? []
+  const guide = LOCAL_GUIDES[item.slug]
   const [deals, reviews] = await Promise.all([
     domestic ? getDomesticDeals() : [],
     reviewSlugs.length
@@ -117,6 +118,18 @@ export default async function DestinationPage({ params }: Props) {
             <Link className="text-link" href="/deals">
               결제 전에 할인코드 확인하기
             </Link>
+          </div>
+        </section>
+      ) : null}
+      {guide ? (
+        <section className="section">
+          <div className="frame">
+            <h2>{item.name} 숙소 주변에서 갈 곳</h2>
+            <p className="section-lede">
+              {guide.before}
+              <a href={guide.url}>{guide.anchor}</a>
+              {guide.after}
+            </p>
           </div>
         </section>
       ) : null}

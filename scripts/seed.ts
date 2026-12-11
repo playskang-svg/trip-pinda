@@ -178,6 +178,8 @@ const toLexical = (blocks: Block[]) => ({
         para(
           block.p.map((part) => {
             if (typeof part === 'string') return textNode(part)
+            // Own-site link (no affiliate key): same tab, rendered without rel by RichText.
+            if ('href' in part) return element('link', [textNode(part.text)], { fields: { linkType: 'custom', url: part.href, newTab: false } })
             const url = issued[part.link]?.url
             // Plain text until the daily issuing quota reaches this link; re-seeding turns it into a link.
             if (!url) return textNode(part.text)

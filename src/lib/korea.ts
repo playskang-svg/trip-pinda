@@ -23,3 +23,26 @@ export const REVIEWS_BY_CITY: Record<string, string[]> = {
   namhae: ['ananti-namhae-review'],
 }
 export const ALL_REVIEWS = Object.values(REVIEWS_BY_CITY).flat()
+
+// noluga.com covers these cities with situation lists (rainy day, kids, free parking...).
+// One followed body link on the city page only: not in the header, footer or other pages.
+export const LOCAL_GUIDES: Record<string, { before: string; anchor: string; after: string; url: string }> = {
+  gangneung: {
+    before: '숙소를 정했다면 주변 일정도 미리 골라 두세요. 비 오는 날 들를 실내 명소, 반려견과 갈 곳, 무료로 주차할 수 있는 명소는 놀러가의 ',
+    anchor: '강릉 가볼 만한 곳 상황별 정리',
+    after: '에서 찾을 수 있습니다.',
+    url: 'https://noluga.com/gangneung',
+  },
+  sokcho: {
+    before: '설악산과 바닷가 사이에서 일정을 짜고 있다면 아이와 갈 곳, 아침 식사 되는 식당, 반나절 코스를 상황별로 나눠 둔 놀러가의 ',
+    anchor: '속초 가볼 만한 곳 안내',
+    after: '를 함께 보세요.',
+    url: 'https://noluga.com/sokcho',
+  },
+  cheonan: {
+    before: '천안에서 하룻밤 묵는다면 비 오는 날 실내 명소와 아이와 갈 곳, 주차가 편한 대형 카페까지 모은 놀러가의 ',
+    anchor: '천안 가볼 만한 곳 정리',
+    after: '에서 주변 일정을 골라 보세요.',
+    url: 'https://noluga.com/cheonan',
+  },
+}

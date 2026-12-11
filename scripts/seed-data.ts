@@ -5,7 +5,8 @@ export const VERIFIED = '2026-11-01T03:00:00.000Z'
 export const DEALS_VERIFIED = '2026-12-10T12:00:00.000Z'
 const END_2026 = '2026-12-31'
 
-type Text = string | { text: string; link: string }
+// link: an issued affiliate key from links.json. href: a plain followed link to one of our own sites (e.g. noluga.com).
+type Text = string | { text: string; link: string } | { text: string; href: string }
 export type Block =
   | { h2: string }
   | { h3: string }

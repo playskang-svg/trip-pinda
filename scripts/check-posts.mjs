@@ -67,7 +67,14 @@ for (const post of all) {
       for (const k of ['hook', 'name', 'button', 'link']) if (!block.cta[k]) errors.push(`${at}: cta missing ${k}`)
     }
     if (Array.isArray(block.p)) {
-      for (const part of block.p) if (typeof part !== 'string' && !links[part.link]?.url) errors.push(`${at}: unknown inline link ${part.link}`)
+      for (const part of block.p) {
+        if (typeof part === 'string') continue
+        if (part.href) {
+          // Own-site links only, never an affiliate tracker in an href part.
+          if (!/^https:\/\/(noluga\.com|[a-z0-9-]+\.pinda\.kr)\//.test(part.href)) errors.push(`${at}: href must point at one of our own sites: ${part.href}`)
+          if (!part.text?.trim()) errors.push(`${at}: empty link text for ${part.href}`)
+        } else if (!links[part.link]?.url) errors.push(`${at}: unknown inline link ${part.link}`)
+      }
     }
     if (block.compare) {
       const { caption, columns, rows } = block.compare
