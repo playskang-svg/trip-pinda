@@ -473,6 +473,17 @@ small {
   font-weight: 700;
 }
 
+.deals .deals__note {
+  font-size: 14.5px;
+  color: var(--ink-soft);
+}
+
+.deals .deals__verified {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  margin-bottom: 0;
+}
+
 .deals strong {
   color: var(--accent-deep);
 }

@@ -47,6 +47,10 @@ export function DealList({ deals }: { deals: Deal[] }) {
                 {deal.endsAt ? `${formatDate(deal.endsAt)}까지` : '상시 진행'}
                 {left !== null && left <= SOON_DAYS ? <strong> 곧 종료</strong> : null}
               </p>
+              {deal.type === 'code' ? (
+                <p className="deals__note">선착순 · 소진 시 종료. 사용 전 예약 화면에서 코드 적용 여부와 최종 금액을 확인하세요.</p>
+              ) : null}
+              {deal.verifiedAt ? <p className="deals__verified">{formatDate(deal.verifiedAt)} 확인</p> : null}
               <span aria-hidden="true" className="button button--go">
                 {ctaLabel(deal, name)}
               </span>
