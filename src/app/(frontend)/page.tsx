@@ -79,7 +79,7 @@ export default async function HomePage() {
                 </small>
                 <CopyCode code={deal.code!} />
                 <AffiliateAnchor className="hero-codes__go" link={deal.affiliateLink}>
-                  {partnerName(deal)}에서 쓰기 →
+                  {partnerName(deal)} 할인 가격보기 →
                 </AffiliateAnchor>
               </li>
             ))}
@@ -140,7 +140,7 @@ export default async function HomePage() {
             <h2>국내 호텔·숙소, 지역별로 고르기</h2>
             <DestinationGrid destinations={domestic.docs} />
             <Link className="text-link" href="/korea">
-              국내 호텔 리뷰와 쿠폰 보기
+              국내 호텔 생생리뷰·쿠폰 보기
             </Link>
           </div>
         </section>

@@ -16,6 +16,7 @@ export function ProductGrid({ products }: { products: Product[] }) {
             )}
             <small>{product.partner}</small>
             <strong>{product.name}</strong>
+            <span className="products__cta">특가 보기 ›</span>
           </AffiliateAnchor>
         </li>
       ))}

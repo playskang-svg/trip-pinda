@@ -26,6 +26,7 @@ html {
 
 body {
   margin: 0;
+  overflow-x: hidden;
   background: var(--ground);
   color: var(--ink);
   font-family: 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
@@ -1734,4 +1735,19 @@ small {
   font-weight: 600;
   color: var(--ink-soft);
   background: #fafcfc;
+}
+
+
+/* noluga와 형식 통일: 이미지카드 비율·CTA·모바일 햄버거 위치 */
+.deal__image, .products img, .products__blank { aspect-ratio: 16 / 10; }
+.post-list img { aspect-ratio: 16 / 10; }
+.products__cta { display: inline-block; margin-top: 6px; font-weight: 700; color: var(--accent-deep); }
+@media (max-width: 960px) {
+  .menu-toggle { margin-left: auto; flex: none; }
+  .site-nav a { min-height: 48px; display: flex; align-items: center; }
+}
+@media (max-width: 560px) {
+  .deals, .post-list { grid-template-columns: minmax(0, 1fr); }
+  .products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .deal__body { padding: 20px; }
 }
