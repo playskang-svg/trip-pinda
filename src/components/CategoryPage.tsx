@@ -65,7 +65,7 @@ export async function CategoryPage({ category }: { category: Category }) {
             <h2>국내 호텔, 지역별로 바로 보기</h2>
             <DestinationLinks destinations={destinations.docs.filter(isDomestic)} kind={cityKind} />
             <Link className="text-link" href="/korea">
-              국내 호텔 리뷰와 쿠폰 모아 보기
+              국내 호텔 생생리뷰·쿠폰 모아 보기
             </Link>
           </div>
         </section>

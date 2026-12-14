@@ -17,8 +17,15 @@ export function SiteHeader({ items, siteName }: { items: Item[]; siteName: strin
     const onKey = (event: KeyboardEvent) => {
       if (event.key === 'Escape') setOpen(false)
     }
+    const onClick = (event: MouseEvent) => {
+      if (!(event.target as HTMLElement).closest('.site-header')) setOpen(false)
+    }
     window.addEventListener('keydown', onKey)
-    return () => window.removeEventListener('keydown', onKey)
+    document.addEventListener('click', onClick)
+    return () => {
+      window.removeEventListener('keydown', onKey)
+      document.removeEventListener('click', onClick)
+    }
   }, [open])
 
   return (

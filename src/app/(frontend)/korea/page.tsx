@@ -73,7 +73,7 @@ export default async function KoreaPage() {
             <h2>호캉스 전에 읽는 호텔 리뷰</h2>
             <PostList posts={posts.docs} />
             <Link className="text-link" href="/posts">
-              호텔 리뷰 전체 보기
+              호텔 생생리뷰 전체 보기
             </Link>
           </div>
         </section>

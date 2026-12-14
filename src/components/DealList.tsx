@@ -7,8 +7,8 @@ import type { Deal } from '@/payload-types'
 const SOON_DAYS = 14
 
 const ctaLabel = (deal: Deal, partner: string) => {
-  if (deal.code) return `${partner}에서 코드 쓰기`
-  return deal.type === 'auto' ? `${partner}에서 할인받기` : `${partner} 특가 보기`
+  if (deal.code) return `${partner} 할인 가격보기`
+  return deal.type === 'auto' ? `${partner} 할인 가격보기` : `${partner} 특가 보기`
 }
 
 // The whole card opens the deal; only the copy button stays separate so a code can be copied first.
