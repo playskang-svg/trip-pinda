@@ -154,6 +154,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                   </Link>
                 ))}
               </nav>
+              <span>협업문의 <a href="mailto:contact@adbles.com">contact@adbles.com</a></span>
               <span>© {new Date().getFullYear()} trip.pinda.kr</span>
             </div>
             <p className="site-footer__note">
